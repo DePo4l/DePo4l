@@ -2,13 +2,6 @@
 
 <img src="img/title.svg" width="640" alt="DePoAl - Game Developer | Unity & Roblox" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7C8CFF&center=true&vCenter=true&width=650&lines=Building+co-op+horror+games;Unity+%7C+C%23+%7C+Netcode;Roblox+%7C+Luau+%7C+Rojo;Competitive+Programming+Enjoyer" alt="Typing SVG" /></a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=DePo4l&label=Profile%20views&color=7C8CFF&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/DePo4l?label=Followers&style=flat&color=7C8CFF" alt="Followers" />
-<img src="https://img.shields.io/badge/Semarang%2C%20Indonesia-📍-7C8CFF?style=flat" alt="Location" />
 
 </div>
 
