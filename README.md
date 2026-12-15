@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🎮 DePoAl
-
-### Game Developer | Unity & Roblox
+<img src="img/title.svg" width="640" alt="DePoAl - Game Developer | Unity & Roblox" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7C8CFF&center=true&vCenter=true&width=650&lines=Building+co-op+horror+games;Unity+%7C+C%23+%7C+Netcode;Roblox+%7C+Luau+%7C+Rojo;Competitive+Programming+Enjoyer" alt="Typing SVG" /></a>
 
