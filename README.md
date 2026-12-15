@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="img/banner-denji-reze.gif" width="640" alt="Chainsaw Man - Denji & Reze" />
+<img src="img/banner-denji-reze.gif" width="100%" alt="Chainsaw Man - Denji & Reze" />
 
 </div>
 
