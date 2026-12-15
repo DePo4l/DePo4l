@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&reversal=false&fontSize=75&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&text=DePoAl&desc=Game%20Developer%20%7C%20Unity%20%26%20Roblox&descSize=20&descAlign=50&descAlignY=60&theme=cobalt&animation=fadeIn" width="100%" />
+# 🎮 DePoAl
+
+### Game Developer | Unity & Roblox
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7C8CFF&center=true&vCenter=true&width=650&lines=Building+co-op+horror+games;Unity+%7C+C%23+%7C+Netcode;Roblox+%7C+Luau+%7C+Rojo;Competitive+Programming+Enjoyer" alt="Typing SVG" /></a>
 
@@ -71,14 +73,6 @@
 ![](https://streak-stats.demolab.com/?user=DePo4l&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=DePo4l&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-# 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=DePo4l&theme=darkhub&no-frame=true&no-bg=true&column=7)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&theme=cobalt" width="100%" />
-
-</div>
