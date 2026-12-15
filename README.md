@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="img/banner.gif" width="520" alt="Chainsaw Man - Reze" />
+
 # 🎮 DePoAl
 
 ### Game Developer | Unity & Roblox
