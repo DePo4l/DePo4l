@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="img/banner.gif" width="520" alt="Chainsaw Man - Reze" />
-
 # 🎮 DePoAl
 
 ### Game Developer | Unity & Roblox
@@ -13,6 +11,12 @@
 <img src="https://komarev.com/ghpvc/?username=DePo4l&label=Profile%20views&color=7C8CFF&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/DePo4l?label=Followers&style=flat&color=7C8CFF" alt="Followers" />
 <img src="https://img.shields.io/badge/Semarang%2C%20Indonesia-📍-7C8CFF?style=flat" alt="Location" />
+
+</div>
+
+<div align="center">
+
+<img src="img/banner.gif" width="520" alt="Chainsaw Man - Reze" />
 
 </div>
 
